@@ -1,0 +1,6 @@
+{
+  "name": "The Prince Quant",
+  "description": "Prince Ssekiboobo's proprietary quantitative hedge fund platform. Featuring multi-strategy 1-minute algorithmic trading across FX and indices, tick-level IS/OOS backtesting, Monte Carlo stress testing, and FundingPips 2-step pro equity protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
